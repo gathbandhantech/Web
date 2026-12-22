@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Gathbandhan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="logo.png" />
+</head>
+<body class="bg-[#FFFDF9] text-stone-800 min-h-screen flex flex-col">
+  <header class="bg-[#5E1128] text-white border-b border-amber-400/30">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <img src="logo.png" alt="Gathbandhan Logo" class="w-10 h-10 rounded-xl object-cover bg-white" />
+        <span class="font-extrabold text-lg">Gathbandhan</span>
+      </a>
+      <nav class="flex items-center gap-2 text-xs sm:text-sm font-bold">
+        <a href="index.html" class="px-3 py-2 rounded-xl hover:bg-white/10">Home</a>
+        <a href="about.html" class="px-3 py-2 rounded-xl hover:bg-white/10">About &amp; Vision</a>
+        <a href="contact.html" class="px-3 py-2 rounded-xl bg-white/15">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-6 text-sm">
+    <div class="bg-white rounded-3xl border border-amber-200 p-6 space-y-3 shadow-sm">
+      <h1 class="text-2xl font-extrabold text-[#8B1E3F]">Contact Us</h1>
+      <p><strong>Owner:</strong> Fuleshwari Sahu</p>
+      <p><strong>Email:</strong> <a href="mailto:gathbandhan.tech@gmail.com" class="text-[#8B1E3F] font-bold underline">gathbandhan.tech@gmail.com</a></p>
+      <p><strong>Office Address:</strong> 28 Sahu Chawl, near Agrawal Transport, Mathpara, Rajnandgaon</p>
+    </div>
+    <form onsubmit="event.preventDefault(); document.getElementById('msg-ok').classList.remove('hidden');" class="bg-white rounded-3xl border border-amber-200 p-6 space-y-3 shadow-sm">
+      <h2 class="text-lg font-extrabold text-stone-900">Send Inquiry</h2>
+      <input required placeholder="Your Name" class="w-full px-3.5 py-2.5 border rounded-xl" />
+      <input required type="email" placeholder="Your Email" class="w-full px-3.5 py-2.5 border rounded-xl" />
+      <textarea required rows="3" placeholder="Message..." class="w-full px-3.5 py-2.5 border rounded-xl"></textarea>
+      <button type="submit" class="w-full py-3 rounded-xl bg-[#8B1E3F] text-white font-extrabold cursor-pointer">Submit</button>
+      <p id="msg-ok" class="hidden text-xs font-bold text-emerald-700">✓ Message noted. Email gathbandhan.tech@gmail.com for fast reply.</p>
+    </form>
+  </main>
+
+  <footer class="mt-auto bg-stone-900 text-stone-300 py-5 px-4 text-center text-xs">
+    © 2026 Gathbandhan • 28 Sahu Chawl, near Agrawal Transport, Mathpara, Rajnandgaon
+  </footer>
+</body>
+</html>
